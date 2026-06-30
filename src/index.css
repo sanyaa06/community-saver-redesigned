@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  --cs-bg: #F8F7F2;
+  --cs-text: #1F2933;
+  --cs-muted: #59636E;
+  --cs-primary: #256D5A;
+  --cs-primary-dark: #1f5b4b;
+  --cs-accent: #D97706;
+  --cs-success: #2E7D32;
+  --cs-warning: #F59E0B;
+  --cs-danger: #DC2626;
+  --cs-border: #D8D3C7;
+  --cs-border-light: #E5E0D6;
+  --cs-card: #FFFFFF;
+}
+
+html {
+  background: var(--cs-bg);
+}
+
+body {
+  color: var(--cs-text);
+  background: var(--cs-bg);
+}
+
+.cs-card {
+  background: var(--cs-card);
+  border: 1px solid var(--cs-border-light);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px -20px rgba(31, 41, 51, 0.35);
+}
+
+.cs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 12px;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+  cursor: pointer;
+}
+
+.cs-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cs-btn-primary {
+  background: var(--cs-primary);
+  color: #fff;
+}
+
+.cs-btn-primary:hover {
+  background: var(--cs-primary-dark);
+}
+
+.cs-btn-secondary {
+  background: var(--cs-bg);
+  color: var(--cs-text);
+  border: 1px solid var(--cs-border);
+}
+
+.cs-btn-ghost {
+  background: transparent;
+  color: var(--cs-primary);
+  border: 1px solid transparent;
+}
+
+.cs-fade-in {
+  animation: csFadeIn 360ms ease both;
+}
+
+.cs-slide-in {
+  animation: csSlideIn 380ms ease both;
+}
+
+.cs-drawer {
+  animation: csDrawerIn 220ms ease both;
+}
+
+.cs-soft-pulse {
+  animation: csSoftPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes csFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes csSlideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes csDrawerIn {
+  from { transform: translateX(24px); opacity: 0.9; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes csSoftPulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.08); }
+}
+
+/* ===== Landing Hero Animations ===== */
+@keyframes landingFadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes landingFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes landingFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes landingGradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes landingPulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.35); }
+  70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+@keyframes landingRipple {
+  0% { transform: scale(0); opacity: 0.45; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+
+.lnd-animate-up { animation: landingFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.lnd-animate-in { animation: landingFadeIn 0.8s ease both; }
+.lnd-float { animation: landingFloat 4.5s ease-in-out infinite; }
+.lnd-gradient-bg {
+  background-size: 200% 200%;
+  animation: landingGradientShift 12s ease infinite;
+}
+.lnd-pulse-ring { animation: landingPulseRing 2.2s ease-out infinite; }
+
+.lnd-btn-ripple { position: relative; overflow: hidden; }
+.lnd-btn-ripple .lnd-ripple-el {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  animation: landingRipple 0.6s ease-out forwards;
+}
+
+.lnd-card-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.lnd-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -18px rgba(15, 23, 42, 0.18);
+}
+
+.lnd-glass {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}

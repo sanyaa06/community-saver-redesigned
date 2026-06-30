@@ -1,0 +1,6 @@
+{
+  "name": "Community Saver",
+  "description": "A full-stack AI-powered community issue reporting platform that allows citizens to report infrastructure issues.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

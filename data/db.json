@@ -1,0 +1,527 @@
+{
+  "users": [
+    {
+      "id": "user_citizen",
+      "name": "Jane Doe",
+      "email": "jane@example.com",
+      "passwordHash": "hash_password",
+      "role": "CITIZEN",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    },
+    {
+      "id": "user_admin",
+      "name": "Super Admin Chief",
+      "email": "superadmin@example.com",
+      "passwordHash": "hash_password",
+      "role": "SUPER_ADMIN",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    },
+    {
+      "id": "user_admin_legacy",
+      "name": "Admin Chief",
+      "email": "admin@example.com",
+      "passwordHash": "hash_password",
+      "role": "SUPER_ADMIN",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    },
+    {
+      "id": "user_region_admin",
+      "name": "Jaipur Region Admin",
+      "email": "regionadmin@example.com",
+      "passwordHash": "hash_password",
+      "role": "REGION_ADMIN",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    },
+    {
+      "id": "user_officer",
+      "name": "John Officer",
+      "email": "officer@example.com",
+      "passwordHash": "hash_password",
+      "role": "OFFICER",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "departmentId": "dept_roads_ward12",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    },
+    {
+      "id": "user_worker",
+      "name": "Dev Field Worker",
+      "email": "worker@example.com",
+      "passwordHash": "hash_password",
+      "role": "FIELD_WORKER",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "createdAt": "2026-06-30T04:38:16.151Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "title": "Deep pothole on Pine Boulevard",
+      "description": "Large potholes on the southbound lane near the school crossing. Cars are swerving to avoid it.",
+      "category": "Roads & Pavements",
+      "severity": "HIGH",
+      "status": "ASSIGNED",
+      "latitude": 26.8535,
+      "longitude": 75.8255,
+      "address": "124 Pine Blvd, Malviya Nagar, Jaipur",
+      "imageUrl": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Roads Department",
+      "priorityScore": 85,
+      "confidence": 96,
+      "slaDeadline": "2026-07-02T04:38:16.151Z",
+      "slaBreachRisk": false,
+      "upvotes": [
+        "user_citizen"
+      ],
+      "downvotes": [],
+      "createdAt": "2026-06-29T04:38:16.151Z",
+      "assignedWorker": "Dev Field Worker",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "departmentId": "dept_roads_ward12",
+      "userId": "user_citizen",
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Citizen reported the issue with image evidence.",
+          "timestamp": "2026-06-29T04:38:16.151Z",
+          "updatedBy": "Citizen"
+        },
+        {
+          "status": "VERIFIED",
+          "title": "Verified by AI",
+          "description": "AI vision confirmed issue authenticity and calculated priority index.",
+          "timestamp": "2026-06-29T05:38:16.151Z",
+          "updatedBy": "Community Saver AI"
+        },
+        {
+          "status": "ASSIGNED",
+          "title": "Assigned to Officer",
+          "description": "Smart routing system assigned this to Roads Department (Officer John).",
+          "timestamp": "2026-06-29T06:38:16.151Z",
+          "updatedBy": "System Dispatch"
+        }
+      ]
+    },
+    {
+      "id": "rep_2",
+      "title": "Water pipe leak near parkway entrance",
+      "description": "A large burst pipe is gushing water onto the pedestrian lane causing massive puddle pooling.",
+      "category": "Water & Utilities",
+      "severity": "CRITICAL",
+      "status": "IN_PROGRESS",
+      "latitude": 26.852,
+      "longitude": 75.824,
+      "address": "Parkway Dr & Oak Rd, Malviya Nagar, Jaipur",
+      "imageUrl": "https://images.unsplash.com/photo-1542013936693-8848e5740a7a?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Water Department",
+      "priorityScore": 94,
+      "confidence": 99,
+      "slaDeadline": "2026-06-30T03:38:16.151Z",
+      "slaBreachRisk": true,
+      "upvotes": [
+        "user_citizen",
+        "user_admin"
+      ],
+      "downvotes": [],
+      "createdAt": "2026-06-28T04:38:16.151Z",
+      "assignedWorker": "Dev Field Worker",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "departmentId": "dept_water_ward12",
+      "userId": "user_citizen",
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Citizen filed critical water emergency.",
+          "timestamp": "2026-06-28T04:38:16.151Z",
+          "updatedBy": "Citizen"
+        },
+        {
+          "status": "VERIFIED",
+          "title": "Verified",
+          "description": "Community confirmed the issue and AI flagged it critical.",
+          "timestamp": "2026-06-28T05:38:16.151Z",
+          "updatedBy": "System"
+        },
+        {
+          "status": "IN_PROGRESS",
+          "title": "Dispatched & Commenced",
+          "description": "SLA priority response activated. Crew dispatched to contain the pipeline.",
+          "timestamp": "2026-06-29T16:38:16.151Z",
+          "updatedBy": "Water Department"
+        }
+      ]
+    },
+    {
+      "id": "rep_3",
+      "title": "Dumped Garbage near market entrance",
+      "description": "A huge pile of household garbage bags dumped on the main street pathway causing terrible stench.",
+      "category": "Sanitation & Waste",
+      "severity": "MEDIUM",
+      "status": "REPORTED",
+      "latitude": 26.912,
+      "longitude": 75.802,
+      "address": "Bapu Bazaar Main Gate, C-Scheme, Jaipur",
+      "imageUrl": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Sanitation Department",
+      "priorityScore": 55,
+      "confidence": 88,
+      "slaDeadline": "2026-07-05T04:38:16.151Z",
+      "slaBreachRisk": false,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": "2026-06-29T16:38:16.151Z",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward11",
+      "departmentId": "dept_roads_ward11",
+      "userId": "user_citizen",
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Citizen filed waste sanitation issue.",
+          "timestamp": "2026-06-29T16:38:16.151Z",
+          "updatedBy": "Citizen"
+        }
+      ]
+    },
+    {
+      "id": "rep_4",
+      "title": "Flickering Streetlight Near Substation",
+      "description": "Streetlight is flickering rapidly causing darkness hazards in evenings on main corner.",
+      "category": "Electricity & Lights",
+      "severity": "LOW",
+      "status": "REPORTED",
+      "latitude": 37.7745,
+      "longitude": -122.419,
+      "address": "10th & Mission St, San Francisco, CA",
+      "imageUrl": "https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Electricity Department",
+      "priorityScore": 35,
+      "confidence": 90,
+      "slaDeadline": "2026-07-10T04:38:16.151Z",
+      "slaBreachRisk": false,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": "2026-06-29T22:38:16.151Z",
+      "cityId": "city_sf",
+      "regionId": "region_sf_ward1",
+      "departmentId": "dept_roads_sf_ward1",
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Flickering corner light registered.",
+          "timestamp": "2026-06-29T22:38:16.151Z",
+          "updatedBy": "Citizen"
+        }
+      ]
+    },
+    {
+      "id": "rep_5",
+      "title": "Broken playground swing in Central Park",
+      "description": "One of the child swings in the main play zone has a broken chain, posing a danger to toddlers.",
+      "category": "Parks & Public Spaces",
+      "severity": "MEDIUM",
+      "status": "COMMUNITY_VERIFIED",
+      "latitude": 26.853,
+      "longitude": 75.8248,
+      "address": "Central Park Play Area, Malviya Nagar, Jaipur",
+      "imageUrl": "https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Parks Department",
+      "priorityScore": 48,
+      "confidence": 92,
+      "slaDeadline": "2026-06-26T04:38:16.151Z",
+      "slaBreachRisk": false,
+      "upvotes": [
+        "user_admin",
+        "user_region_admin"
+      ],
+      "downvotes": [],
+      "createdAt": "2026-06-20T04:38:16.151Z",
+      "resolverPhotoUrl": "https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=800&q=80",
+      "resolutionNote": "Replaced the rusted iron chains with heavy-duty polymer coated safety chains and verified swing height balance.",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "departmentId": "dept_parks_ward12",
+      "userId": "user_citizen",
+      "resolutionVerification": {
+        "isResolved": true,
+        "resolutionConfidence": 98,
+        "remainingIssue": "None. All chains and connectors secured.",
+        "recommendation": "No further action. Close ticket.",
+        "verifiedAt": "2026-06-26T04:38:16.151Z"
+      },
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Citizen flagged broken toddler swing safety hazard.",
+          "timestamp": "2026-06-20T04:38:16.151Z",
+          "updatedBy": "Citizen"
+        },
+        {
+          "status": "VERIFIED",
+          "title": "Verified by AI",
+          "description": "Computer Vision identified critical structural fatigue in swing chain.",
+          "timestamp": "2026-06-20T05:38:16.151Z",
+          "updatedBy": "Community Saver AI"
+        },
+        {
+          "status": "ASSIGNED",
+          "title": "Assigned to Parks Dept",
+          "description": "Ticket automatically routed to Parks maintenance crew.",
+          "timestamp": "2026-06-21T04:38:16.151Z",
+          "updatedBy": "System Routing"
+        },
+        {
+          "status": "IN_PROGRESS",
+          "title": "Repair Commenced",
+          "description": "Work order accepted by maintenance team and dispatched.",
+          "timestamp": "2026-06-25T04:38:16.151Z",
+          "updatedBy": "Parks Department"
+        },
+        {
+          "status": "RESOLVED",
+          "title": "Resolved by Crew",
+          "description": "Crew installed a brand new chain swing assembly and uploaded proof.",
+          "timestamp": "2026-06-26T04:38:16.151Z",
+          "updatedBy": "Parks Maintenance Crew"
+        },
+        {
+          "status": "COMMUNITY_VERIFIED",
+          "title": "Community Verified",
+          "description": "Two nearby residents successfully verified and signed off the repair.",
+          "timestamp": "2026-06-26T07:38:16.151Z",
+          "updatedBy": "Community Referees"
+        }
+      ]
+    },
+    {
+      "id": "rep_6",
+      "title": "Overflowing garbage container in Main Market",
+      "description": "Commercial bins are completely full. Garbage bags are piled on the side attracting stray animals.",
+      "category": "Sanitation & Waste",
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "latitude": 26.8545,
+      "longitude": 75.826,
+      "address": "Market Entrance Gate 3, Malviya Nagar, Jaipur",
+      "imageUrl": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=800&q=80",
+      "suggestedDepartment": "Sanitation Department",
+      "priorityScore": 78,
+      "confidence": 95,
+      "slaDeadline": "2026-06-29T04:38:16.151Z",
+      "slaBreachRisk": false,
+      "upvotes": [
+        "user_region_admin"
+      ],
+      "downvotes": [],
+      "createdAt": "2026-06-26T04:38:16.151Z",
+      "resolverPhotoUrl": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
+      "resolutionNote": "Sanitation truck cleared the backlog and sanitized the vicinity with disinfectants.",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12",
+      "departmentId": "dept_sanitation_ward12",
+      "userId": "user_citizen",
+      "resolutionVerification": {
+        "isResolved": true,
+        "resolutionConfidence": 96,
+        "remainingIssue": "Container empty. Minor surface sweep needed.",
+        "recommendation": "Scheduled routine clearance twice weekly.",
+        "verifiedAt": "2026-06-28T04:38:16.151Z"
+      },
+      "timeline": [
+        {
+          "status": "REPORTED",
+          "title": "Issue Reported",
+          "description": "Garbage dump reported.",
+          "timestamp": "2026-06-26T04:38:16.151Z",
+          "updatedBy": "Citizen"
+        },
+        {
+          "status": "VERIFIED",
+          "title": "AI Verification Complete",
+          "description": "AI classified as Sanitation issue and flagged high severity.",
+          "timestamp": "2026-06-26T04:53:16.151Z",
+          "updatedBy": "Community Saver AI"
+        },
+        {
+          "status": "ASSIGNED",
+          "title": "Assigned to Sanitation Unit",
+          "description": "Routed to Waste Disposal Team 3.",
+          "timestamp": "2026-06-27T04:38:16.151Z",
+          "updatedBy": "System dispatcher"
+        },
+        {
+          "status": "RESOLVED",
+          "title": "Resolved by Sanitation Unit",
+          "description": "Clearance complete and chemical sanitizers sprayed.",
+          "timestamp": "2026-06-28T04:38:16.151Z",
+          "updatedBy": "Sanitation Crew"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "com_1",
+      "reportId": "rep_1",
+      "userId": "user_officer",
+      "userName": "John Officer",
+      "userRole": "OFFICER",
+      "text": "Inspected the pothole in Malviya Nagar. Team scheduled to fill asphalt tomorrow morning.",
+      "createdAt": "2026-06-29T10:38:16.151Z",
+      "isOfficial": true
+    },
+    {
+      "id": "com_2",
+      "reportId": "rep_1",
+      "userId": "user_citizen",
+      "userName": "Jane Doe",
+      "userRole": "CITIZEN",
+      "text": "Thank you! It was getting really dangerous near our house.",
+      "createdAt": "2026-06-29T16:38:16.151Z"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city_jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 26.9124,
+      "longitude": 75.7873
+    },
+    {
+      "id": "city_sf",
+      "name": "San Francisco",
+      "state": "California",
+      "country": "USA",
+      "latitude": 37.7749,
+      "longitude": -122.4194
+    }
+  ],
+  "regions": [
+    {
+      "id": "region_ward12",
+      "cityId": "city_jaipur",
+      "name": "Ward 12 (Malviya Nagar)",
+      "latitude": 26.853,
+      "longitude": 75.825,
+      "radiusKm": 3
+    },
+    {
+      "id": "region_ward11",
+      "cityId": "city_jaipur",
+      "name": "Ward 11 (C-Scheme)",
+      "latitude": 26.911,
+      "longitude": 75.801,
+      "radiusKm": 2
+    },
+    {
+      "id": "region_ward10",
+      "cityId": "city_jaipur",
+      "name": "Ward 10 (Raja Park)",
+      "latitude": 26.898,
+      "longitude": 75.828,
+      "radiusKm": 2
+    },
+    {
+      "id": "region_ward9",
+      "cityId": "city_jaipur",
+      "name": "Ward 9 (Mansarovar)",
+      "latitude": 26.854,
+      "longitude": 75.756,
+      "radiusKm": 4
+    },
+    {
+      "id": "region_ward8",
+      "cityId": "city_jaipur",
+      "name": "Ward 8 (Vaishali Nagar)",
+      "latitude": 26.906,
+      "longitude": 75.736,
+      "radiusKm": 3
+    },
+    {
+      "id": "region_sf_ward1",
+      "cityId": "city_sf",
+      "name": "Ward 1 (Downtown)",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "radiusKm": 2
+    },
+    {
+      "id": "region_sf_ward2",
+      "cityId": "city_sf",
+      "name": "Ward 2 (Mission)",
+      "latitude": 37.7599,
+      "longitude": -122.4148,
+      "radiusKm": 2
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept_roads_ward12",
+      "name": "Roads Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12"
+    },
+    {
+      "id": "dept_water_ward12",
+      "name": "Water Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12"
+    },
+    {
+      "id": "dept_sanitation_ward12",
+      "name": "Sanitation Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12"
+    },
+    {
+      "id": "dept_electricity_ward12",
+      "name": "Electricity Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12"
+    },
+    {
+      "id": "dept_parks_ward12",
+      "name": "Parks Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward12"
+    },
+    {
+      "id": "dept_roads_ward11",
+      "name": "Roads Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward11"
+    },
+    {
+      "id": "dept_water_ward11",
+      "name": "Water Department",
+      "cityId": "city_jaipur",
+      "regionId": "region_ward11"
+    },
+    {
+      "id": "dept_roads_sf_ward1",
+      "name": "Roads Department",
+      "cityId": "city_sf",
+      "regionId": "region_sf_ward1"
+    },
+    {
+      "id": "dept_water_sf_ward1",
+      "name": "Water Department",
+      "cityId": "city_sf",
+      "regionId": "region_sf_ward1"
+    }
+  ]
+}
